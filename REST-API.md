@@ -17,7 +17,9 @@ Response
 
 ```
 
+## tunnel mappings
 
+Tunnel mappings represent traffic forwarding from a domain name to a listening end of the tunnel residing inside the cloudserver. A set of subsequent
 
 ## /api/proxy-mappings/
 
