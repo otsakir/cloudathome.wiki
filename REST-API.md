@@ -16,8 +16,7 @@ Response
 PATCH /api/homes/1
 {"public_key":"newpublickey"}
 
-Response 200 OK
-{"index":1, "ssh_username": "home01_alice", "public_key":"newpublickey"}
+Response 204 NO CONTENT
 ```
 
 ### TBD
